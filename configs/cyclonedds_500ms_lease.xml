@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CycloneDDS xmlns="https://cdds.io/config">
+  <Domain id="any">
+    <General>
+      <Interfaces>
+        <!-- Replace enp3s0 with your wired robot-facing Ethernet NIC (192.168.123.x) -->
+        <NetworkInterface name="enp3s0" priority="default" multicast="default" />
+      </Interfaces>
+      <AllowMulticast>default</AllowMulticast>
+    </General>
+    <Discovery>
+      <!-- Shortened from 100s default to 500ms per unitree_sdk2_python PR #190 -->
+      <LeaseDuration>500ms</LeaseDuration>
+    </Discovery>
+  </Domain>
+</CycloneDDS>
