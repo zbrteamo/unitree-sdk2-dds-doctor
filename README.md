@@ -73,3 +73,11 @@ python3 scripts/audit_unitree_ros2_jazzy_cmake.py --workspace /path/to/unitree_r
 ## 6. License
 
 All scripts, tests, and XML configs are licensed under the **MIT License** ([`LICENSE`](LICENSE)). Written documentation (`README.md` and `docs/`) is licensed under **CC BY 4.0** ([`LICENSE-DOCS.md`](LICENSE-DOCS.md)). Contains zero credentials, internal hosts, or customer data.
+
+<!-- SANDBOX_3D_DEMO:START -->
+## Interactive 3D Sandbox & 1080P Real-Robot Demos
+
+- **Zero-Login 25,645-Point Real-Robot 3D Virtual Sandbox**: [Launch GUMA Robots Studio 3D Sandbox](https://www.lllrobots.com/studio-demo/?lang=en&utm_source=github&utm_medium=readme&utm_campaign=unitree-sdk2-dds-doctor) — explore multi-robot navigation, LiDAR point-cloud scenes, and fleet task workflows directly in your browser without creating an account.
+
+- **1080P Real-Robot Footage & Architecture**: [Watch GUMA Robots Studio 1080P Demos](https://www.lllrobots.com/en/studio.html?utm_source=github&utm_medium=readme&utm_campaign=unitree-sdk2-dds-doctor) — real-hardware autonomous material handling, showroom navigation, and whole-robot deployment documentation.
+<!-- SANDBOX_3D_DEMO:END -->
