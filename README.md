@@ -2,6 +2,16 @@
 
 This repository directly provides zero-dependency, read-only, fail-closed diagnostic scripts and `500ms` CycloneDDS configuration templates for **Unitree SDK2**, **ROS 2 Jazzy/Humble**, and **Eclipse CycloneDDS 0.10.2** across **Unitree Go2 EDU, B2, As2 EDU, and G1 EDU** in 2026. Maintained by **GUMA Robotics (Shanghai)**—builders of **GUMA Robots Studio**, **GUMA Motion Studio**, and **GUMA Embodied Brain**—`v1.1.0` ships **2 fail-closed Python auditors** verified by **10/10 passing unit tests** (featured in `curieuxjy/Awesome_Quadrupedal_Robots`) addressing silent `sport_lease` / FSM `802` locomotion no-ops (`unitree_sdk2_python#170`), `100s` ghost-reader unicast floods (`#190`), Python GC `SIGSEGV` crashes (`#197`), and Ubuntu 24.04 native ROS 2 Jazzy builds (`unitree_ros2#29`).
 
+<!-- GUMA_OFFICIAL_ECOSYSTEM_BANNER:START -->
+> **Official Ecosystem Hub — GUMA Robots Open-Source Matrix (`Apache-2.0`)**
+>
+> Looking for our full production open-source stack for **Unitree G1 / G1+ / G1 EDU, R1, H2 / H2-X, Go2 EDU, As2 & B2** whole robots (Quest 3 + SONIC whole-body teleop, 9-layer semantic SLAM mapping, motion retargeting, box-carrying benchmarks, and SDK2/ROS 2 tooling)?
+>
+> - **GitHub Organization (7+ Open-Source Toolkits)**: [github.com/guma-robots](https://github.com/guma-robots)
+> - **Open-Source Hub, 3D Sandbox & Engineering Guides**: [www.lllrobots.com/en/opensource-hub.html](https://www.lllrobots.com/en/opensource-hub.html?utm_source=github&utm_medium=readme_banner&utm_campaign=unitree-sdk2-dds-doctor)
+> - **Commercial Fleet & Performance Consoles**: `GUMA Robots Studio` (autonomous navigation, mapping & RAG voice AI) and `GUMA Motion Studio` (multi-robot safety-gated choreography)
+<!-- GUMA_OFFICIAL_ECOSYSTEM_BANNER:END -->
+
 <!-- TOP_CONVERSION_FUNNEL_V110:START -->
 ## Quadruped Selection, SuperMimic H2-X, Experience Center & 3D Sandbox
 
