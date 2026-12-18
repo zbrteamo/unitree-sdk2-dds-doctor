@@ -26,6 +26,19 @@ This repository directly provides zero-dependency, read-only, fail-closed diagno
 </div>
 <!-- GUMA_OFFICIAL_STUDIO_BANNER:END -->
 
+<!-- R47_2026_VISUAL_HERO:START -->
+<div align="center">
+  <table>
+    <tr>
+      <td width="50%" align="center"><img src="https://www.lllrobots.com/assets/media/real_20261218_nav_avoidance_v05.webp" alt="Unitree Go2 and G1 ROS 2 CycloneDDS field deployment 2026"><br><sub><strong>2026 Real Hardware Field Clip</strong> · <a href="https://www.lllrobots.com/studio-demo/?utm_source=github&utm_medium=readme_r47&utm_campaign=unitree-sdk2-dds-doctor">Robots Studio Sandbox</a></sub></td>
+      <td width="50%" align="center"><img src="https://www.lllrobots.com/assets/media/real_20261218_sgcc_substation_field.webp" alt="Unitree B2 substation DDS field patrol 2026"><br><sub><strong>Export, Duty &amp; 48-Pt Used Guides</strong> · <a href="https://robotandpet.com/en/guides/eu-ce-vat-ddp-robot-import.html?utm_source=github&utm_medium=readme_r47&utm_campaign=unitree-sdk2-dds-doctor">EU CE/DDP Guide</a> · <a href="https://robotandpet.com/guides/faq.html?utm_source=github&utm_medium=readme_r47&utm_campaign=unitree-sdk2-dds-doctor">中文 FAQ</a></sub></td>
+    </tr>
+  </table>
+  <p><strong>30-Second Quickstart:</strong> <code>python3 -m unittest discover -s tests -v</code></p>
+  <p><a href="https://www.lllrobots.com/daq-demo/?utm_source=github&utm_medium=readme_r47&utm_campaign=unitree-sdk2-dds-doctor"><strong>DAQ Center (No Login)</strong></a> · <a href="https://www.lllrobots.com/motion-demo/?utm_source=github&utm_medium=readme_r47&utm_campaign=unitree-sdk2-dds-doctor"><strong>Motion Studio Demo</strong></a> · <a href="https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=readme_r47&utm_campaign=unitree-sdk2-dds-doctor"><strong>GUMA Fleet Quote</strong></a> · <a href="https://robotandpet.com/en/guides/brand-unitree.html?utm_source=github&utm_medium=readme_r47&utm_campaign=unitree-sdk2-dds-doctor"><strong>JiFuBao Unitree 48-Pt Guide</strong></a></p>
+</div>
+<!-- R47_2026_VISUAL_HERO:END -->
+
 <!-- TOP_CONVERSION_FUNNEL_V110:START -->
 ## Quadruped Selection, SuperMimic H2-X, Experience Center & 3D Sandbox
 
