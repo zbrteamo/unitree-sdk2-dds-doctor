@@ -1,16 +1,15 @@
 # Unitree SDK2 & CycloneDDS Doctor (`v1.1.0` — Go2 EDU, B2, As2 EDU & G1 EDU)
 
 <!-- JIFUBAO_TOP_DESK:START -->
-> **Direct Hardware & Engineering Desk**: WhatsApp [**`+86 199 0379 9558`**](https://wa.me/8619903799558) | [**Direct Quote & Email Desk**](https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=readme_top_r63&utm_campaign=unitree-sdk2-dds-doctor) | CN `400-160-6010` / Used `400-110-1606`
-> **New Unitree Export & Event Rental (EXW-DDP, custom quote)**: [**goomrobot.com Wholesale Quote**](https://goomrobot.com/en/wholesale-quote.html?utm_source=github&utm_medium=readme_top_r63&utm_campaign=unitree-sdk2-dds-doctor) | [**Event Rental**](https://goomrobot.com/en/services/robot-rental.html?utm_source=github&utm_medium=readme_top_r63&utm_campaign=unitree-sdk2-dds-doctor) *(H1-2/H2/H2-X research & static display only; stage choreography uses G1/R1)*
-> **48-Pt Inspected Used Unitree Export**: [**JiFuBao (`robotandpet.com`) 48-Pt Video Inspection**](https://robotandpet.com/en/guides/48-point-video-inspection.html?utm_source=github&utm_medium=readme_top_r63&utm_campaign=unitree-sdk2-dds-doctor) | [**Unitree Stock Guide**](https://robotandpet.com/guides/brand-unitree.html?utm_source=github&utm_medium=readme_top_r63&utm_campaign=unitree-sdk2-dds-doctor)
-> **Custom Dev & Shanghai Showroom**: [**Go2 EDU / G1 SDK2 & DDS Integration Dev**](https://www.lllrobots.com/studio.html?utm_source=github&utm_medium=readme_top_r63&utm_campaign=unitree-sdk2-dds-doctor) | [**Book Shanghai Showroom Visit**](https://www.lllrobots.com/en/shanghai-showroom.html?utm_source=github&utm_medium=readme_top_r63&utm_campaign=unitree-sdk2-dds-doctor)
+> **Engineer & Buyer Direct Desk**: WhatsApp [**`+86 199 0379 9558`**](https://wa.me/8619903799558) | [**3-Field Quote & Email Desk**](https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=readme_top&utm_campaign=unitree-sdk2-dds-doctor) | CN `400-160-6010` / Pre-Owned `400-110-1606`
+> **New Unitree Export & Custom Dev**: [**goomrobot.com Wholesale Quote (EXW-DDP)**](https://goomrobot.com/en/wholesale-quote.html?utm_source=github&utm_medium=readme_top&utm_campaign=unitree-sdk2-dds-doctor) | [**Robots Studio SDK2 & DDS Support**](https://goomrobot.com/en/studio.html?utm_source=github&utm_medium=readme_top&utm_campaign=unitree-sdk2-dds-doctor) | [**Shanghai Showroom**](https://www.lllrobots.com/en/shanghai-showroom.html?utm_source=github&utm_medium=readme_top&utm_campaign=unitree-sdk2-dds-doctor)
+> **48-Pt Checked Pre-Owned Unitree**: [**JiFuBao (`robotandpet.com`) 48-Pt Video Inspection**](https://robotandpet.com/en/guides/48-point-video-inspection.html?utm_source=github&utm_medium=readme_top&utm_campaign=unitree-sdk2-dds-doctor) | [**Used Valuation Guide**](https://robotandpet.com/en/guides/used-unitree-g1-go2-b2-valuation.html?utm_source=github&utm_medium=readme_top&utm_campaign=unitree-sdk2-dds-doctor)
+> **Hardware Boundaries**: Stage choreography runs on **G1 / R1** only (`H1-2 / H2 / H2-X` are research & static display only); standard `B2 / B2-W / Go2-W` are `IP67` weatherproof only (`!= B2-Ex`, Zone 1/2 needs certified `B2-Ex`); `Go2 AIR / PRO` lack low-level `unitree_sdk2` (use `Go2 EDU`).
 
-| Quick Spec | Verified Engineering Scope |
+| Quick Spec | Verified Scope |
 |---|---|
-| **Target Hardware** | Unitree Go2 EDU / G1 / B2 *(Go2 AIR/PRO lack low-level SDK2; B2/B2-W standard IP67 != B2-Ex)* |
-| **Core Stack** | unitree_sdk2 + CycloneDDS subnet/NIC diagnostics |
-| **Local Verification** | `python3 -m unittest discover -s tests` |
+| **Stack** | unitree_sdk2, CycloneDDS Diagnostics, ROS 2 Humble/Jazzy |
+| **Local Check** | `python3 -m unittest discover -s tests` |
 <!-- JIFUBAO_TOP_DESK:END -->
 
 This repository directly provides zero-dependency, read-only, fail-closed diagnostic scripts and `500ms` CycloneDDS configuration templates for **Unitree SDK2**, **ROS 2 Jazzy/Humble**, and **Eclipse CycloneDDS 0.10.2** across **Unitree Go2 EDU, B2, As2 EDU, and G1 EDU** in 2026. Maintained by **GUMA Robotics (Shanghai)**—builders of **Robots Studio**, **Motion Studio**, and **DAQ Center**—`v1.1.0` ships **2 fail-closed Python auditors** verified by **10/10 passing unit tests** (featured in `curieuxjy/Awesome_Quadrupedal_Robots`) addressing silent `sport_lease` / FSM `802` locomotion no-ops (`unitree_sdk2_python#170`), `100s` ghost-reader unicast floods (`#190`), Python GC `SIGSEGV` crashes (`#197`), and Ubuntu 24.04 native ROS 2 Jazzy builds (`unitree_ros2#29`).
